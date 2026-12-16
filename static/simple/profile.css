@@ -17,7 +17,7 @@ header {
   display: flex;
   align-items: center;
   gap: 32px;
-  margin-bottom: 48px;
+  margin-bottom: 24px;
 }
 
 .portrait {
@@ -53,14 +53,18 @@ nav a:hover { opacity: 1; }
 nav img { width: 20px; }
 nav img[src="youtube.svg"] { width: 26px; }
 
-ul {
+h2 { font-size: 1.1rem; margin: 24px 0 8px; }
+.interests { padding-left: 1.3em; margin: 0 0 20px; }
+.interests li + li { margin-top: 4px; }
+
+.featured {
   list-style: none;
-  margin: 0;
+  margin: 32px 0 0;
   padding: 0;
   border-top: 1px solid currentColor;
 }
 
-li { border-bottom: 1px solid currentColor; }
+.featured li { border-bottom: 1px solid currentColor; }
 
 li a {
   display: flex;
